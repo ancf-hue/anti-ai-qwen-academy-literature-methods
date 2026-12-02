@@ -1,0 +1,1984 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>анти ии qwen академия | методические рекомендации по литературе</title>
+  <meta name="description" content="Бесплатный социальный офлайн-проект. Методические рекомендации по литературе для учителей по преподаванию учебного предмета в образовательных организациях с высокой долей обучающихся с рисками учебной неуспешности. Таблицы, схемы, типология ошибок, анализ заданий, дифференциация помощи, белый фон, чёрные буквы, работает без интернета.">
+
+  <!-- favicon.ico должен лежать рядом с index.html -->
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <link rel="apple-touch-icon" href="favicon.ico">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: #ffffff;
+      color: #000000;
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+
+    a {
+      color: #000000;
+      text-decoration: underline;
+    }
+
+    a:hover {
+      text-decoration: none;
+      border-bottom: 2px solid #000000;
+    }
+
+    button,
+    input,
+    select,
+    textarea {
+      font: inherit;
+    }
+
+    :focus-visible {
+      outline: 3px solid #000000;
+      outline-offset: 3px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      z-index: 100;
+      background: #000000;
+      color: #ffffff;
+      padding: 10px 14px;
+      border-radius: 0 0 10px 0;
+      text-decoration: none;
+      font-weight: 800;
+    }
+
+    .skip-link:focus {
+      left: 0;
+    }
+
+    .container {
+      width: min(1120px, 92%);
+      margin: 0 auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: #ffffff;
+      border-bottom: 2px solid #000000;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 12px 0;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .logo-wrap {
+      width: 46px;
+      height: 46px;
+      flex: 0 0 auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid #000000;
+      border-radius: 14px;
+      background: #ffffff;
+      overflow: hidden;
+    }
+
+    .brand-logo,
+    .brand-logo-fallback {
+      width: 46px;
+      height: 46px;
+      display: block;
+      object-fit: contain;
+      background: #ffffff;
+    }
+
+    .brand-logo-fallback {
+      display: none;
+    }
+
+    .logo-wrap.img-error .brand-logo {
+      display: none;
+    }
+
+    .logo-wrap.img-error .brand-logo-fallback {
+      display: block;
+    }
+
+    .brand strong {
+      display: block;
+      font-size: 16px;
+      line-height: 1.2;
+      font-weight: 900;
+      letter-spacing: -0.01em;
+    }
+
+    .brand small {
+      display: block;
+      color: #000000;
+      font-size: 12px;
+      line-height: 1.35;
+      margin-top: 2px;
+    }
+
+    nav {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      max-width: 900px;
+    }
+
+    nav a {
+      color: #000000;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 13px;
+      border-bottom: 2px solid transparent;
+      padding-bottom: 2px;
+      white-space: nowrap;
+    }
+
+    nav a:hover {
+      border-bottom-color: #000000;
+      text-decoration: none;
+    }
+
+    main {
+      padding-bottom: 40px;
+    }
+
+    section {
+      padding: 28px 0;
+      scroll-margin-top: 110px;
+    }
+
+    h1 {
+      font-size: clamp(32px, 5vw, 56px);
+      line-height: 1.05;
+      margin: 16px 0;
+      letter-spacing: -0.03em;
+    }
+
+    h2 {
+      font-size: clamp(24px, 3vw, 34px);
+      margin: 0 0 14px;
+      line-height: 1.15;
+      border-bottom: 2px solid #000000;
+      padding-bottom: 8px;
+    }
+
+    h3 {
+      font-size: 20px;
+      margin: 20px 0 10px;
+      line-height: 1.25;
+    }
+
+    h4 {
+      font-size: 16px;
+      margin: 16px 0 8px;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    ul,
+    ol {
+      margin: 0 0 12px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 8px 12px;
+      border: 1px solid #000000;
+      border-radius: 999px;
+      background: #ffffff;
+      font-size: 13px;
+      font-weight: 850;
+      line-height: 1.2;
+    }
+
+    .lead {
+      color: #000000;
+      max-width: 72ch;
+      font-size: 16px;
+    }
+
+    .note {
+      color: #000000;
+      font-size: 13px;
+      margin-top: 10px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 18px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid #000000;
+      background: #ffffff;
+      color: #000000;
+      padding: 12px 16px;
+      border-radius: 14px;
+      font-weight: 850;
+      cursor: pointer;
+      text-decoration: none;
+      font-size: 15px;
+      transition: transform 0.12s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      text-decoration: none;
+      border-bottom: 3px solid #000000;
+    }
+
+    .btn.small {
+      padding: 9px 12px;
+      font-size: 14px;
+      border-radius: 12px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 24px;
+      padding: 42px 0 24px;
+      align-items: start;
+    }
+
+    .panel {
+      border: 1px solid #000000;
+      border-radius: 22px;
+      padding: 22px;
+      background: #ffffff;
+    }
+
+    .panel h3 {
+      margin-top: 0;
+    }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin: 16px 0;
+    }
+
+    .metric {
+      border: 1px solid #000000;
+      border-radius: 16px;
+      padding: 14px;
+      background: #ffffff;
+      min-height: 78px;
+    }
+
+    .metric strong {
+      display: block;
+      font-size: 22px;
+      margin-bottom: 4px;
+      line-height: 1.1;
+    }
+
+    .metric span {
+      color: #000000;
+      font-size: 12px;
+      font-weight: 750;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+      gap: 16px;
+      margin: 14px 0;
+    }
+
+    .card {
+      border: 1px solid #000000;
+      border-radius: 18px;
+      padding: 18px;
+      background: #ffffff;
+      break-inside: avoid;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      font-size: 18px;
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 6px 10px;
+      border: 1px solid #000000;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 850;
+      margin-bottom: 10px;
+      background: #ffffff;
+    }
+
+    .callout {
+      border: 1px solid #000000;
+      border-left: 6px solid #000000;
+      padding: 14px 16px;
+      margin: 14px 0;
+      background: #ffffff;
+      break-inside: avoid;
+    }
+
+    .callout p:last-child {
+      margin-bottom: 0;
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 14px 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0;
+      font-size: 0.95rem;
+      break-inside: auto;
+    }
+
+    caption {
+      text-align: left;
+      font-weight: 900;
+      padding-bottom: 8px;
+    }
+
+    th,
+    td {
+      border: 1px solid #000000;
+      padding: 9px 10px;
+      vertical-align: top;
+      text-align: left;
+    }
+
+    th {
+      background: #ffffff;
+      font-weight: 900;
+    }
+
+    tr {
+      break-inside: avoid;
+    }
+
+    .algorithm {
+      counter-reset: step;
+      list-style: none;
+      padding-left: 0;
+      display: grid;
+      gap: 10px;
+      margin: 14px 0;
+    }
+
+    .algorithm li {
+      position: relative;
+      padding-left: 44px;
+      margin-bottom: 0;
+      break-inside: avoid;
+    }
+
+    .algorithm li::before {
+      counter-increment: step;
+      content: counter(step);
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 30px;
+      height: 30px;
+      border: 1px solid #000000;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+      background: #ffffff;
+    }
+
+    .checklist {
+      list-style: none;
+      padding-left: 0;
+      display: grid;
+      gap: 10px;
+      margin: 14px 0;
+    }
+
+    .checklist li {
+      position: relative;
+      border: 1px solid #000000;
+      border-radius: 14px;
+      padding: 12px 14px 12px 42px;
+      background: #ffffff;
+      margin-bottom: 0;
+      break-inside: avoid;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .checklist li::before {
+      content: "☐";
+      position: absolute;
+      left: 12px;
+      top: 11px;
+      font-size: 18px;
+      line-height: 1;
+    }
+
+    .checklist li.done {
+      border-width: 3px;
+      padding: 11px 13px 11px 41px;
+      font-weight: 850;
+    }
+
+    .checklist li.done::before {
+      content: "☒";
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+    }
+
+    .scheme-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 16px;
+      margin: 14px 0;
+    }
+
+    .scheme-card {
+      border: 1px solid #000000;
+      border-radius: 18px;
+      padding: 18px;
+      background: #ffffff;
+      break-inside: avoid;
+    }
+
+    .scheme-card h3 {
+      margin-top: 0;
+      font-size: 18px;
+    }
+
+    .scheme-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      border: 1px solid #000000;
+      border-radius: 12px;
+      background: #ffffff;
+      margin: 10px 0;
+    }
+
+    .scheme-svg rect {
+      fill: #ffffff;
+      stroke: #000000;
+      stroke-width: 2;
+    }
+
+    .scheme-svg line,
+    .scheme-svg path {
+      stroke: #000000;
+      stroke-width: 2;
+      fill: none;
+    }
+
+    .scheme-svg polygon {
+      fill: #000000;
+    }
+
+    .scheme-svg text {
+      fill: #000000;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      font-size: 13px;
+    }
+
+    .scheme-svg .small {
+      font-size: 11px;
+    }
+
+    .support-card {
+      border: 2px solid #000000;
+      border-radius: 24px;
+      padding: 24px;
+      background: #ffffff;
+      break-inside: avoid;
+    }
+
+    .support-card h2 {
+      margin-top: 0;
+    }
+
+    .phone {
+      font-weight: 900;
+      text-decoration: none;
+      border-bottom: 2px dashed #000000;
+      color: #000000;
+      white-space: nowrap;
+    }
+
+    .phone:hover {
+      border-bottom-style: solid;
+      text-decoration: none;
+    }
+
+    .inline-control {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin: 10px 0;
+    }
+
+    footer {
+      padding: 28px 0 46px;
+      color: #000000;
+      text-align: center;
+      border-top: 2px solid #000000;
+      margin-top: 24px;
+      font-size: 14px;
+    }
+
+    #toastRegion {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      z-index: 1000;
+      display: grid;
+      gap: 10px;
+      max-width: min(380px, calc(100vw - 32px));
+    }
+
+    .toast {
+      padding: 12px 14px;
+      border: 2px solid #000000;
+      border-radius: 14px;
+      background: #ffffff;
+      font-weight: 850;
+    }
+
+    .toast.error {
+      background: #ffffff;
+    }
+
+    @media (max-width: 860px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+
+      .metrics {
+        grid-template-columns: 1fr;
+      }
+
+      nav {
+        gap: 8px;
+      }
+
+      nav a {
+        font-size: 12px;
+      }
+    }
+
+    @media print {
+      header,
+      nav,
+      .actions,
+      .btn,
+      button,
+      #toastRegion,
+      .skip-link {
+        display: none !important;
+      }
+
+      body {
+        background: #ffffff;
+        color: #000000;
+        font-size: 12pt;
+      }
+
+      .container {
+        width: 100%;
+      }
+
+      section {
+        padding: 12px 0;
+      }
+
+      .panel,
+      .card,
+      .scheme-card,
+      .support-card,
+      .callout {
+        background: #ffffff;
+        break-inside: avoid;
+      }
+
+      .table-wrap {
+        overflow: visible;
+      }
+
+      .checklist li.done {
+        background: #ffffff;
+      }
+
+      table {
+        font-size: 10.5pt;
+      }
+
+      a[href^="http"]::after,
+      a[href^="tel"]::after {
+        content: " (" attr(href) ")";
+        font-size: 90%;
+        color: #000000;
+      }
+
+      .support-card {
+        border: 1px solid #000000;
+      }
+
+      .phone {
+        border-bottom: 1px solid #000000;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">перейти к содержимому</a>
+
+  <header>
+    <div class="container topbar">
+      <div class="brand">
+        <span class="logo-wrap">
+          <img
+            class="brand-logo"
+            src="favicon.ico"
+            alt="логотип анти ии qwen академия"
+            onerror="this.parentElement.classList.add('img-error')"
+          >
+          <svg class="brand-logo-fallback" viewBox="0 0 64 64" role="img" aria-label="запасной логотип анти ии qwen академия">
+            <rect x="2" y="2" width="60" height="60" rx="16" fill="#000000"></rect>
+            <circle cx="30" cy="30" r="16" fill="none" stroke="#ffffff" stroke-width="5"></circle>
+            <path d="M40 40 L52 52" stroke="#ffffff" stroke-width="6" stroke-linecap="round"></path>
+          </svg>
+        </span>
+
+        <div>
+          <strong>анти ии qwen академия</strong>
+          <small>методические рекомендации по литературе • 2027</small>
+        </div>
+      </div>
+
+      <nav aria-label="основная навигация">
+        <a href="#why">зачем</a>
+        <a href="#diagnostics">диагностика</a>
+        <a href="#problems">проблемы</a>
+        <a href="#program">программа</a>
+        <a href="#terms">термины</a>
+        <a href="#lyrics">лирика</a>
+        <a href="#tasks">задания</a>
+        <a href="#differentiation">дифференциация</a>
+        <a href="#errors">ошибки</a>
+        <a href="#methods">методика</a>
+        <a href="#assessment">оценивание</a>
+        <a href="#checklist">чек-лист</a>
+        <a href="#about">о проекте</a>
+        <a href="#support">поддержать</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="hero" id="top">
+      <div>
+        <span class="badge">бесплатный социальный офлайн-проект</span>
+        <h1>методические рекомендации по литературе</h1>
+        <p class="lead">
+          Для учителей по преподаванию учебного предмета в образовательных организациях
+          с высокой долей обучающихся с рисками учебной неуспешности.
+        </p>
+        <p class="lead">
+          Материал помогает учителю выявить причины трудностей, систематизировать ключевые
+          содержательные линии курса, усилить работу с литературоведческими терминами,
+          анализом текста (особенно лирики), развернутыми ответами и сочинением, а также выстроить подготовку
+          к экзамену через диагностику, дифференциацию помощи и формирующее оценивание
+          без механического прорешивания вариантов.
+        </p>
+
+        <div class="actions">
+          <button class="btn" type="button" onclick="window.print()">печать / pdf</button>
+          <a class="btn" href="#errors">типология ошибок</a>
+          <a class="btn" href="#lyrics">анализ лирики</a>
+          <a class="btn" href="#differentiation">дифференциация помощи</a>
+          <a class="btn" href="#checklist">чек-лист учителя</a>
+          <a class="btn" href="#support">поддержать проект</a>
+        </div>
+      </div>
+
+      <aside class="panel" aria-label="краткая информация о документе">
+        <h3>быстрые ориентиры</h3>
+        <div class="metrics">
+          <div class="metric">
+            <strong>13</strong>
+            <span>разделов</span>
+          </div>
+          <div class="metric">
+            <strong>9</strong>
+            <span>таблиц</span>
+          </div>
+          <div class="metric">
+            <strong>15+</strong>
+            <span>примеров заданий</span>
+          </div>
+          <div class="metric">
+            <strong>0</strong>
+            <span>сбора данных</span>
+          </div>
+        </div>
+
+        <p class="note">
+          Основа: анализ типичных проблем подготовки участников ЕГЭ по литературе,
+          методические рекомендации С.А. Зинина, 2020 г., открытые банковские материалы ФИПИ.
+        </p>
+        <p class="note">
+          Перед публичным использованием сверяйте нумерацию, формат и критерии
+          экзаменационных заданий с актуальной спецификацией текущего года.
+        </p>
+      </aside>
+    </section>
+
+    <section id="why">
+      <h2>1. зачем нужен проект</h2>
+      <p>
+        Частой причиной учебной неуспешности обучающихся является слабая сформированность
+        метапредметных умений и/или существенные пробелы в базовой предметной подготовке.
+      </p>
+      <p>
+        Литература требует одновременного владения теоретическими понятиями, знанием текстов,
+        умением анализировать, сопоставлять, аргументировать и писать связные тексты.
+        Слабоуспевающий ученик часто не «не хочет учиться», а не понимает, как связаны
+        формулировка задания, литературный материал и собственный ответ.
+      </p>
+      <p>
+        Важнейшим залогом успеха на экзамене является хорошее знание текстов художественных произведений.
+        Без этого невозможно выполнить ни одно задание, требующее анализа или аргументации.
+      </p>
+
+      <div class="callout">
+        <p>
+          <strong>Главный принцип:</strong> по итогам диагностики складывается содержательная
+          картина проблем в обучении каждого класса, которая берётся за основу адресной
+          корректировки методики работы учителя и образовательных программ.
+        </p>
+        <p>
+          <strong>Ключевой вопрос учителя:</strong> не только «Что ты думаешь?»,
+          но и <strong>«На каком основании?», «Где это в тексте?», «Как это подтверждается?»</strong>
+        </p>
+      </div>
+    </section>
+
+    <section id="diagnostics">
+      <h2>2. диагностика рисков учебной неуспешности</h2>
+      <p>
+        Перед корректировкой методики важно понять, какая именно проблема преобладает
+        в классе или у конкретного ученика.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 1. карта диагностики по литературе</caption>
+          <thead>
+            <tr>
+              <th>признак проблемы</th>
+              <th>что проверять</th>
+              <th>первый шаг учителя</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Слабые читательские навыки</td>
+              <td>
+                Умение понять текст, выделить главное, определить тему, идею,
+                проблематику, найти ключевые эпизоды и детали.
+              </td>
+              <td>
+                Детально разбирать содержание произведений, учить пересказывать
+                и выделять опорные смыслы. Использовать различные виды чтения.
+              </td>
+            </tr>
+            <tr>
+              <td>Слабое знание литературоведческих терминов</td>
+              <td>
+                Понимание и различение тропов, жанров, родов литературы,
+                литературных направлений.
+              </td>
+              <td>
+                Возвращаться к опорным таблицам терминов, тренировать
+                распознавание в тексте, а не зубрёжку определений.
+              </td>
+            </tr>
+            <tr>
+              <td>Неумение анализировать текст (пересказ)</td>
+              <td>
+                Способность видеть роль детали, композиции, конфликта,
+                авторскую позицию, избегать примитивного пересказа сюжета.
+              </td>
+              <td>
+                Использовать вопросы: «Что это?», «Зачем автор это использует?»,
+                «Как это связано с идеей?». Вводить алгоритм: тезис → цитата → анализ → вывод.
+              </td>
+            </tr>
+            <tr>
+              <td>Трудности с лирикой</td>
+              <td>
+                Попытка искать «сюжет» в стихотворении вместо анализа образа лирического героя
+                и средств выразительности.
+              </td>
+              <td>
+                Отработать специальный алгоритм анализа лирики (см. раздел «Лирика»).
+              </td>
+            </tr>
+            <tr>
+              <td>Слабая письменная речь</td>
+              <td>
+                Умение строить связное рассуждение, аргументировать, избегать
+                речевых ошибок (тавтология, плеоназм, нарушение сочетаемости).
+              </td>
+              <td>
+                Вводить работу над ошибками по типологии, алгоритмы написания ответа,
+                речевые клише для переходов.
+              </td>
+            </tr>
+            <tr>
+              <td>Массовые одинаковые пробелы в классе</td>
+              <td>
+                Одни и те же ошибки в терминологии, анализе, аргументации,
+                знании текстов.
+              </td>
+              <td>
+                Корректировать программу: включать компенсирующее повторение,
+                тематические наборы заданий.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="problems">
+      <h2>3. типичные проблемы по литературе</h2>
+      <p>
+        Анализ подготовки обучающихся, балансирующих на грани минимального балла, показывает,
+        что трудные зоны связаны не только с отдельными темами, но и с общим непониманием
+        способов работы с художественным текстом.
+      </p>
+
+      <div class="grid">
+        <article class="card">
+          <span class="tag">текст</span>
+          <h3>незнание содержания</h3>
+          <p>
+            Слабое знание текста художественного произведения — первопричина
+            «обвальных» неудач в выполнении заданий.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">термины</span>
+          <h3>смешение понятий</h3>
+          <p>
+            Ученики путают литературные направления и роды, жанры и роды,
+            тропы и фигуры речи.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">анализ</span>
+          <h3>подмена анализа пересказом</h3>
+          <p>
+            Вместо ответа на вопрос ученик пересказывает сюжет или рассуждает
+            «обо всём понемногу».
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">сопоставление</span>
+          <h3>трудности с контекстом</h3>
+          <p>
+            Подбор второго произведения для сопоставления вызывает значительно
+            больше затруднений, чем первого.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">сочинение</span>
+          <h3>непонимание темы</h3>
+          <p>
+            Трудности начинаются не с написания, а с понимания формулировки темы,
+            выделения ключевых слов и вопроса.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">речь</span>
+          <h3>речевые ошибки</h3>
+          <p>
+            Низкая речевая культура, тавтология, неуместное употребление слов,
+            нарушение лексической сочетаемости.
+          </p>
+        </article>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 2. зоны повышенного риска</caption>
+          <thead>
+            <tr>
+              <th>содержательная линия</th>
+              <th>что вызывает трудности</th>
+              <th>что усиливать</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>«Слово о полку Игореве»</td>
+              <td>
+                Жанровое своеобразие, анализ художественных средств,
+                неоднозначность авторского отношения.
+              </td>
+              <td>
+                Повторение на новом уровне, связь с другими произведениями.
+              </td>
+            </tr>
+            <tr>
+              <td>«Евгений Онегин», «Мёртвые души»</td>
+              <td>
+                Вопросы проблемного характера, роль автора-повествователя.
+              </td>
+              <td>
+                Анализ авторской позиции, отказ от «наивно-реалистического» восприятия.
+              </td>
+            </tr>
+            <tr>
+              <td>«Война и мир»</td>
+              <td>
+                Слабое знание эпического текста, хронологии, историко-культурного контекста.
+              </td>
+              <td>
+                Работа с картой событий, опорными схемами, ключевыми эпизодами.
+              </td>
+            </tr>
+            <tr>
+              <td>«Преступление и наказание»</td>
+              <td>
+                Нравственно-этическое, религиозно-философское содержание.
+              </td>
+              <td>
+                Обсуждение проблематики, анализ снов и монологов.
+              </td>
+            </tr>
+            <tr>
+              <td>Поэма «Кому на Руси жить хорошо»</td>
+              <td>
+                Плохая ориентация в сюжете и системе образов, незавершённость поэмы.
+              </td>
+              <td>
+                Работа со схемой путешествия, таблицей героев.
+              </td>
+            </tr>
+            <tr>
+              <td>Лирика Тютчева и Фета</td>
+              <td>
+                Философская проблематика, новаторство поэзии.
+              </td>
+              <td>
+                Анализ лирического героя, ключевых образов, настроения.
+              </td>
+            </tr>
+            <tr>
+              <td>Драматургия Чехова</td>
+              <td>
+                Особенности сюжетосложения, подтекст, внутренняя мотивация героев.
+              </td>
+              <td>
+                Анализ ремарок, диалогов, подтекста.
+              </td>
+            </tr>
+            <tr>
+              <td>«Тихий Дон»</td>
+              <td>
+                Недостаточное знание текста крупного эпического произведения.
+              </td>
+              <td>
+                Обзорное изучение, опорные схемы, ключевые эпизоды.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="program">
+      <h2>4. корректировка образовательной программы</h2>
+      <p>
+        Если в классе высокая доля обучающихся с рисками учебной неуспешности, обычная уроковая
+        последовательность может быть недостаточной. Программа должна быть адаптирована под
+        реальный уровень подготовки учащихся.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 3. ориентиры по корректировке программы</caption>
+          <thead>
+            <tr>
+              <th>направление</th>
+              <th>что делать</th>
+              <th>зачем</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Компенсирующее повторение</td>
+              <td>
+                Включить повторение ключевых тем 8–9 классов, актуализировать
+                проблематику и художественное своеобразие произведений.
+              </td>
+              <td>
+                Многие ошибки в 10–11 классах вызваны пробелами в базовых знаниях.
+              </td>
+            </tr>
+            <tr>
+              <td>Работа с текстом</td>
+              <td>
+                Использовать разные виды чтения, структурировать текст,
+                выделять ключевые эпизоды, вести читательский дневник.
+              </td>
+              <td>
+                Без знания текста невозможно выполнить ни одно задание.
+              </td>
+            </tr>
+            <tr>
+              <td>Заучивание наизусть</td>
+              <td>
+                Стимулировать и контролировать заучивание знаковых стихотворений
+                и фрагментов.
+              </td>
+              <td>
+                Лирика требует знания текста практически наизусть.
+              </td>
+            </tr>
+            <tr>
+              <td>Работа с терминами</td>
+              <td>
+                Систематически использовать термины при анализе текста,
+                а не заучивать их как словарные статьи.
+              </td>
+              <td>
+                Термины — инструмент анализа, а не самоцель.
+              </td>
+            </tr>
+            <tr>
+              <td>Алгоритмы ответа</td>
+              <td>
+                Вводить схемы: тезис → аргумент → пример из текста → вывод.
+              </td>
+              <td>
+                Помогает слабому ученику строить связное высказывание.
+              </td>
+            </tr>
+            <tr>
+              <td>Отказ от подмены курса тестами</td>
+              <td>
+                Не сводить подготовку к прорешиванию вариантов. Использовать
+                тематические наборы и анализ текстов.
+              </td>
+              <td>
+                Формирует понимание литературы, а не навык угадывания.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Важно:</strong> подготовка к экзамену не должна подменять обучение литературе.
+          Иначе учащиеся учатся выбирать ответ, но не умеют читать текст, анализировать его
+          и объяснять свою позицию.
+        </p>
+      </div>
+    </section>
+
+    <section id="terms">
+      <h2>5. литературоведческие термины</h2>
+      <p>
+        ЕГЭ по литературе не требует схоластического воспроизведения знаний. Все задания
+        обращены непосредственно к тексту художественного произведения. Термины — это
+        инструмент анализа, а не самоцель.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 4. основные группы терминов</caption>
+          <thead>
+            <tr>
+              <th>группа</th>
+              <th>примеры</th>
+              <th>что должен уметь ученик</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Литературные роды</td>
+              <td>эпос, лирика, драма, лироэпос</td>
+              <td>определять род произведения</td>
+            </tr>
+            <tr>
+              <td>Жанры</td>
+              <td>роман, повесть, рассказ, поэма, комедия, трагедия, элегия</td>
+              <td>соотносить произведение с жанром</td>
+            </tr>
+            <tr>
+              <td>Тропы</td>
+              <td>метафора, эпитет, сравнение, олицетворение, гипербола</td>
+              <td>находить в тексте и объяснять роль</td>
+            </tr>
+            <tr>
+              <td>Фигуры речи</td>
+              <td>антитеза, инверсия, анафора, риторический вопрос</td>
+              <td>видеть в тексте и объяснять функцию</td>
+            </tr>
+            <tr>
+              <td>Композиция</td>
+              <td>экспозиция, завязка, кульминация, развязка, эпилог</td>
+              <td>определять элементы композиции</td>
+            </tr>
+            <tr>
+              <td>Литературные направления</td>
+              <td>классицизм, сентиментализм, романтизм, реализм, модернизм</td>
+              <td>соотносить произведение с направлением</td>
+            </tr>
+            <tr>
+              <td>Стихосложение</td>
+              <td>хорей, ямб, дактиль, амфибрахий, анапест</td>
+              <td>определять стихотворный размер</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>примеры заданий на термины</h3>
+
+      <div class="callout">
+        <p><strong>Пример 1.</strong> Укажите название использованного М.Е. Салтыковым-Щедриным приёма фантастического преувеличения, предполагающего соединение фантастики и реальности.</p>
+        <p><strong>Ответ:</strong> гротеск.</p>
+      </div>
+
+      <div class="callout">
+        <p><strong>Пример 2.</strong> Назовите приём сопоставления предметов и явлений, использованный автором: «Как нищие в лохмотьях, стояли придорожные ракиты».</p>
+        <p><strong>Ответ:</strong> сравнение.</p>
+      </div>
+
+      <div class="callout">
+        <p><strong>Пример 3.</strong> Назовите средство создания образа Сони, строящееся на описании её внешности.</p>
+        <p><strong>Ответ:</strong> портрет.</p>
+      </div>
+
+      <div class="callout">
+        <p><strong>Пример 4.</strong> Слова и действия Лопахина сопровождаются комментариями «Смеется», «Хохочет», «Топает ногами». Как в драматургии называются подобные комментарии?</p>
+        <p><strong>Ответ:</strong> ремарки.</p>
+      </div>
+
+      <div class="callout">
+        <p><strong>Пример 5.</strong> Как называется приём поэтической звукописи, к которому прибегает поэт в последней строфе стихотворения («бурливее река»)?</p>
+        <p><strong>Ответ:</strong> аллитерация.</p>
+      </div>
+    </section>
+
+    <section id="lyrics">
+      <h2>6. особый случай: анализ лирики</h2>
+      <p>
+        Значительно труднее для слабоуспевающих сочинение по лирике, где опора на текст требует
+        знания стихотворений (хотя бы фрагментарного) практически наизусть. При этом лирические
+        произведения не позволяют анализировать их исключительно на простейшем, сюжетном уровне
+        в силу их родо-жанровой природы.
+      </p>
+
+      <div class="callout">
+        <p>
+          <strong>Важно:</strong> Не пытайтесь искать «сюжет» или «героя» в привычном смысле.
+          В лирике герой — это голос автора, выражающий переживание.
+        </p>
+      </div>
+
+      <h3>алгоритм анализа лирического стихотворения</h3>
+      <ol class="algorithm">
+        <li><strong>Тема:</strong> О чем стихи? (Любовь, природа, смерть, гражданственность).</li>
+        <li><strong>Настроение:</strong> Какое чувство доминирует? (Тревога, торжество, грусть, светлая печаль).</li>
+        <li><strong>Образ лирического героя:</strong> Кто говорит? Какова его позиция по отношению к миру?</li>
+        <li><strong>Средства создания образа:</strong> Метафоры, эпитеты, звукопись, ритм, синтаксис.</li>
+        <li><strong>Идея:</strong> Главный философский или эмоциональный вывод поэта.</li>
+      </ol>
+
+      <div class="scheme-grid">
+        <article class="scheme-card">
+          <h3>схема: путь от пересказа к анализу лирики</h3>
+          <svg class="scheme-svg" viewBox="0 0 760 180" role="img" aria-label="схема анализа лирики">
+            <rect x="20" y="60" width="140" height="60"></rect>
+            <text x="90" y="85" text-anchor="middle">ЧТО сказано?</text>
+            <text x="90" y="103" text-anchor="middle" class="small">(Тема / Сюжет)</text>
+
+            <line x1="160" y1="90" x2="220" y2="90"></line>
+            <polygon points="220,90 210,85 210,95"></polygon>
+
+            <rect x="225" y="60" width="140" height="60"></rect>
+            <text x="295" y="85" text-anchor="middle">КАК сказано?</text>
+            <text x="295" y="103" text-anchor="middle" class="small">(Средства выраз.)</text>
+
+            <line x1="365" y1="90" x2="425" y2="90"></line>
+            <polygon points="425,90 415,85 415,95"></polygon>
+
+            <rect x="430" y="60" width="140" height="60"></rect>
+            <text x="500" y="85" text-anchor="middle">ЗАЧЕМ нужно?</text>
+            <text x="500" y="103" text-anchor="middle" class="small">(Авторский замысел)</text>
+
+            <line x1="570" y1="90" x2="630" y2="90"></line>
+            <polygon points="630,90 620,85 620,95"></polygon>
+
+            <rect x="635" y="60" width="105" height="60"></rect>
+            <text x="687" y="85" text-anchor="middle">ВЫВОД</text>
+            <text x="687" y="103" text-anchor="middle" class="small">(Идея / Настроение)</text>
+          </svg>
+        </article>
+      </div>
+    </section>
+
+    <section id="tasks">
+      <h2>7. задания с развернутым ответом</h2>
+      <p>
+        Для выполнения заданий с развернутым ответом (8, 9, 15, 16, 17) от экзаменуемого
+        требуется умение создавать монологические высказывания, строить самостоятельные
+        рассуждения на литературном материале.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 5. типы заданий с развернутым ответом</caption>
+          <thead>
+            <tr>
+              <th>задание</th>
+              <th>тип</th>
+              <th>что требуется</th>
+              <th>типичная ошибка</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>8, 15</td>
+              <td>ответ на проблемный вопрос к тексту или фрагменту</td>
+              <td>дать прямой ответ, аргументировать с опорой на текст</td>
+              <td>подмена ответа пересказом</td>
+            </tr>
+            <tr>
+              <td>9, 16</td>
+              <td>сопоставительное задание</td>
+              <td>подобрать два произведения и сопоставить с исходным</td>
+              <td>содержательное несоответствие контекста</td>
+            </tr>
+            <tr>
+              <td>17</td>
+              <td>сочинение на литературную тему</td>
+              <td>раскрыть тему, аргументировать, соблюсти логику и речь</td>
+              <td>непонимание формулировки темы</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>примеры заданий</h3>
+
+      <div class="callout">
+        <p><strong>Задание 8.</strong> Как сложность взаимоотношений Обломова и Ольги проявляется в данном фрагменте?</p>
+        <p><strong>Задание 15.</strong> Что даёт основание отнести стихотворение Ф.И. Тютчева «С поляны коршун поднялся» к философской поэзии?</p>
+      </div>
+
+      <div class="callout">
+        <p><strong>Задание 9.</strong> В каких произведениях русских писателей герои живут прошлым и в чём с ними можно сопоставить героев пьесы М. Горького «На дне»?</p>
+        <p><strong>Задание 16.</strong> В творчестве каких русских поэтов созданы идеальные женские образы и в чём эти образы созвучны образу блоковской Прекрасной Дамы?</p>
+      </div>
+
+      <h3>алгоритм ответа на задание 8 / 15</h3>
+      <ol class="algorithm">
+        <li>Внимательно прочитать вопрос, выделить ключевые слова.</li>
+        <li>Дать прямой ответ на вопрос (тезис).</li>
+        <li>Привести аргумент из текста (эпизод, деталь, цитата).</li>
+        <li>Объяснить, как аргумент подтверждает тезис.</li>
+        <li>Сделать вывод, соотносящийся с вопросом.</li>
+      </ol>
+
+      <h3>алгоритм ответа на задание 9 / 16</h3>
+      <ol class="algorithm">
+        <li>Определить аспект сопоставления (тема, мотив, проблема, образ).</li>
+        <li>Назвать первое произведение и автора.</li>
+        <li>Кратко объяснить, как в нём раскрывается аспект.</li>
+        <li>Назвать второе произведение и автора.</li>
+        <li>Кратко объяснить, как в нём раскрывается аспект.</li>
+        <li>Сделать вывод о сходстве и различии.</li>
+      </ol>
+
+      <div class="callout">
+        <p>
+          <strong>Совет:</strong> при подборе второго произведения для сопоставления
+          выбирайте текст, который вы хорошо знаете. Лучше два простых и точных примера,
+          чем один сложный и один «притянутый».
+        </p>
+      </div>
+    </section>
+
+    <section id="differentiation">
+      <h2>8. дифференциация помощи на уроке</h2>
+      <p>
+        Для слабоуспевающих обучающихся критически важна не столько сложность задания,
+        сколько мера помощи учителя. Дифференциация позволяет каждому ученику двигаться
+        в своей зоне ближайшего развития.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 6. уровни дифференциации помощи</caption>
+          <thead>
+            <tr>
+              <th>уровень поддержки</th>
+              <th>действие учителя</th>
+              <th>пример применения</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Максимальная помощь</td>
+              <td>
+                Учитель задает наводящие вопросы к тексту, помогает найти цитату,
+                комментирует каждый шаг анализа.
+              </td>
+              <td>
+                «Где в главе 5 мы видим, что Раскольников колеблется? Найди слово,
+                обозначающее сомнение.»
+              </td>
+            </tr>
+            <tr>
+              <td>Частичная помощь</td>
+              <td>
+                Ученик получает опорную схему ответа или карточку с терминами.
+              </td>
+              <td>
+                Карточка: «Портрет = внешность. Психологизм = внутренний мир. Не путай!»
+              </td>
+            </tr>
+            <tr>
+              <td>Самостоятельная работа</td>
+              <td>
+                Ученик выполняет задание сам, используя опорные карточки, алгоритмы
+                или прошлые примеры.
+              </td>
+              <td>
+                Черновик сочинения с проверкой по чек-листу: «Есть ли у меня тезис? Есть ли цитата? Объяснил ли я связь?»
+              </td>
+            </tr>
+            <tr>
+              <td>Творческое применение</td>
+              <td>
+                Ученик применяет знание в новой нестандартной ситуации, приводит свои
+                примеры, аргументирует позицию.
+              </td>
+              <td>
+                Мини-эссе: «Докажите, что образ Печорина — это зеркало эпохи».
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Принцип:</strong> постепенно снижайте уровень помощи. Сегодня ученик
+          решает задачу с подсказкой, завтра — самостоятельно, послезавтра — объясняет решение соседу.
+        </p>
+      </div>
+    </section>
+
+    <section id="errors">
+      <h2>9. типология речевых и терминологических ошибок</h2>
+      <p>
+        Работа над ошибками должна быть не наказанием, а материалом для роста:
+        ученик определяет тип ошибки, находит правило, приводит свой пример
+        и исправляет текст.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 7. типология речевых ошибок</caption>
+          <thead>
+            <tr>
+              <th>№</th>
+              <th>вид ошибки</th>
+              <th>пример</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>Тавтология, повтор одного слова, однообразные конструкции</td>
+              <td>Ф.М. Достоевский — великий русский писатель девятнадцатого века, который написал известные психологические романы.</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>Неуместное употребление эмоционально-окрашенных слов</td>
+              <td>Лучший писатель своего времени...</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>Употребление слова в несвойственном значении</td>
+              <td>Молодая девушка Катерина рано поженилась.</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>Неразличение синонимичных слов</td>
+              <td>В поэму «Двенадцать» Блок включает символы.</td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td>Употребление слов иной стилевой окраски</td>
+              <td>Раскольников является архетипом романа.</td>
+            </tr>
+            <tr>
+              <td>6</td>
+              <td>Неудачное употребление местоимений</td>
+              <td>Ф.М. Достоевский создал роман «Преступление и наказание». В своем произведении автор...</td>
+            </tr>
+            <tr>
+              <td>7</td>
+              <td>Употребление лишних слов</td>
+              <td>Есенин воспел бедную скудость русской деревни.</td>
+            </tr>
+            <tr>
+              <td>8</td>
+              <td>Неоправданное употребление просторечных слов</td>
+              <td>По мнению Онегина, Ольга была дурочкой.</td>
+            </tr>
+            <tr>
+              <td>9</td>
+              <td>Нарушение лексической сочетаемости</td>
+              <td>Автор использует художественные особенности (вместо средства).</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>типичные ошибки в ответах на термины</h3>
+
+      <div class="callout">
+        <p><strong>1. Искажение термина или замена его на другое, близкое по звучанию.</strong></p>
+        <ul>
+          <li>вместо «трагедия» — «драматургия»;</li>
+          <li>вместо «повесть» — «повествование»;</li>
+          <li>вместо «реализм» — «реальность»;</li>
+          <li>вместо «анафора» — «анафема»;</li>
+          <li>вместо «аллегория» — «ассоциация».</li>
+        </ul>
+      </div>
+
+      <div class="callout">
+        <p><strong>2. Попытка сочинить собственный термин вместо требуемого.</strong></p>
+        <ul>
+          <li>вместо «деталь» — «детализация», «уточнение», «акцент»;</li>
+          <li>вместо «психологизм» — «внутренний портрет»;</li>
+          <li>вместо «диалог» — «краткословие».</li>
+        </ul>
+      </div>
+
+      <div class="callout">
+        <p><strong>3. Подбор бытового синонима, заменяющего не освоенное понятие.</strong></p>
+        <ul>
+          <li>вместо «психологизм» — «настроение», «чувствительность»;</li>
+          <li>вместо «антитеза» — «противопоставление»;</li>
+          <li>вместо «олицетворение» — «одушевление».</li>
+        </ul>
+      </div>
+
+      <div class="callout">
+        <p><strong>4. Смешение терминов и понятий.</strong></p>
+        <ul>
+          <li>«контраст» и «конфликт»;</li>
+          <li>«литературное направление» и «род литературы»;</li>
+          <li>«жанр произведения» и «род литературы».</li>
+        </ul>
+      </div>
+
+      <div class="callout">
+        <p><strong>5. Воспроизведение в ответе ключевого слова из задания.</strong></p>
+        <ul>
+          <li>вместо «риторический вопрос» — «скрытый»;</li>
+          <li>вместо «портрет» — «описание»;</li>
+          <li>вместо «олицетворение» — «одушевление».</li>
+        </ul>
+      </div>
+
+      <div class="callout">
+        <p><strong>6. Ошибки в определении типологии героев.</strong></p>
+        <ul>
+          <li>вместо «второстепенный» — «внесценический», «внесюжетный», «вспомогательный»;</li>
+          <li>вместо «рассказчик» — «лирический герой».</li>
+        </ul>
+      </div>
+
+      <div class="callout">
+        <p><strong>7. Затруднения в определении стихотворного размера.</strong></p>
+        <p>
+          Выпускники с низким уровнем подготовки не различают стихотворные размеры,
+          нередко затрудняясь в определении не только трёхсложных, но и двусложных размеров.
+        </p>
+      </div>
+    </section>
+
+    <section id="methods">
+      <h2>10. методика организации учебной деятельности</h2>
+      <p>
+        В целях компенсации наиболее значимых недостатков в образовательной подготовке
+        обучающихся необходимо сосредоточить внимание на изучении произведений,
+        входящих в кодификатор, и последовательно организовать повторение материала.
+      </p>
+
+      <h3>этапы индивидуальной работы</h3>
+      <ol class="algorithm">
+        <li>Диагностика сформированности универсальных учебных действий и степени освоения элементов содержания.</li>
+        <li>Выявление степени мотивации к учебной деятельности и причин её снижения.</li>
+        <li>Планирование работы по преодолению выявленных проблем с учётом индивидуальных особенностей.</li>
+        <li>Формирование индивидуальной образовательной траектории.</li>
+        <li>Реализация намеченного плана и анализ результатов.</li>
+      </ol>
+
+      <h3>эффективный подход к обучению</h3>
+      <ul>
+        <li>снижение темпа подачи нового учебного материала;</li>
+        <li>декомпозиция элементов содержания;</li>
+        <li>поэтапность выполнения заданий с использованием промежуточных «подводящих» упражнений;</li>
+        <li>особое внимание к повторению и закреплению каждого освоенного элемента;</li>
+        <li>использование тематики заданий, близкой к повседневной жизни и личным интересам;</li>
+        <li>игровая форма занятий;</li>
+        <li>комментирование учеником своих действий при решении задачи.</li>
+      </ul>
+
+      <h3>этапы работы над заданием</h3>
+      <ol class="algorithm">
+        <li>Внимательно прочитать условие, выделить ключевые моменты.</li>
+        <li>Определить, какое понятие или алгоритм описывается в задаче.</li>
+        <li>Построить модель: таблицу, схему, план ответа.</li>
+        <li>Записать нужную формулу или алгоритм.</li>
+        <li>Выполнить вычисления или рассуждения.</li>
+        <li>Зафиксировать ответ.</li>
+        <li>Проверить реалистичность результата и соответствие вопросу.</li>
+      </ol>
+
+      <div class="callout">
+        <p>
+          После прохождения всех этапов решения задания у обучающегося должно сформироваться
+          внутреннее убеждение: <strong>«Я сделал задание верно!»</strong>
+        </p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 8. как усилить традиционное упражнение</caption>
+          <thead>
+            <tr>
+              <th>традиционный вариант</th>
+              <th>усиленный вариант</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Назовите литературный род произведения.</td>
+              <td>
+                Назовите литературный род. По каким признакам вы это определили?
+                Что отличает этот род от других?
+              </td>
+            </tr>
+            <tr>
+              <td>Найдите в тексте эпитет.</td>
+              <td>
+                Найдите эпитет. Какую роль он играет? Что изменилось бы, если бы
+                эпитета не было?
+              </td>
+            </tr>
+            <tr>
+              <td>Объясните, почему герой поступил так.</td>
+              <td>
+                Объясните поступок героя. На каком основании вы сделали вывод?
+                Подтвердите текстом.
+              </td>
+            </tr>
+            <tr>
+              <td>Напишите сочинение на тему.</td>
+              <td>
+                Напишите сочинение. Выделите ключевые слова темы, сформулируйте
+                главную мысль, подберите аргументы.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="assessment">
+      <h2>11. формирующее оценивание</h2>
+      <p>
+        Формирующее оценивание — это оценивание для обучения. Оно помогает учителю и ученику
+        понять, насколько успешно идёт сам учебный процесс, а не только зафиксировать
+        итоговый результат.
+      </p>
+
+      <h3>принципы</h3>
+      <ul>
+        <li>оценивание ученика относительно его самого, а не относительно других;</li>
+        <li>проверка развития навыков, а не приписывание способностей;</li>
+        <li>быстрая и оперативная обратная связь;</li>
+        <li>поиск лучших учебных достижений, а не только типичных ошибок;</li>
+        <li>открытость и понятность критериев;</li>
+        <li>регулярность: оценивание встроено в урок, а не только в контрольную работу;</li>
+        <li>участие ученика в самооценке и взаимопроверке.</li>
+      </ul>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 9. виды оценивания на уроках литературы</caption>
+          <thead>
+            <tr>
+              <th>вид</th>
+              <th>когда проводится</th>
+              <th>цель</th>
+              <th>инструменты</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>предварительное</td>
+              <td>в начале года или перед новой темой.</td>
+              <td>
+                выяснить уровень готовности, обнаружить пробелы в знании текстов,
+                терминов, анализе.
+              </td>
+              <td>
+                мини-диагностика, устный опрос, простая таблица, план ответа.
+              </td>
+            </tr>
+            <tr>
+              <td>текущее</td>
+              <td>в процессе обучения.</td>
+              <td>
+                констатировать достижения, корректировать способ действия, развивать
+                самоконтроль.
+              </td>
+              <td>
+                карточки с алгоритмом, взаимопроверка, анализ ошибки, самооценка.
+              </td>
+            </tr>
+            <tr>
+              <td>промежуточное</td>
+              <td>после большой темы или части курса.</td>
+              <td>
+                проверить соответствие результата требованиям и довести до нужного уровня.
+              </td>
+              <td>
+                опорная схема, тематическая работа, мини-проект, защита решения.
+              </td>
+            </tr>
+            <tr>
+              <td>итоговое</td>
+              <td>после изучения курса или его части.</td>
+              <td>
+                зафиксировать уровень освоения знаний и умений.
+              </td>
+              <td>
+                комбинированная проверочная работа, разбор типичных ошибок.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Работа над ошибками</strong> должна быть не наказанием, а материалом для роста:
+          ученик определяет тип ошибки, находит правило или алгоритм, приводит свой пример
+          и исправляет текст.
+        </p>
+      </div>
+    </section>
+
+    <section id="checklist">
+      <h2>12. чек-лист учителя литературы</h2>
+      <p>
+        Используйте этот список для планирования работы с классом, где высокая доля обучающихся
+        рискует не преодолеть минимальный порог. Пункты можно отмечать прямо на странице.
+        Отметки не сохраняются после перезагрузки.
+      </p>
+
+      <ul class="checklist" id="teacherChecklist">
+        <li role="checkbox" aria-checked="false" tabindex="0">проведена диагностика: чтение, термины, анализ, аргументация, речь, самоконтроль.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">определены 3–5 ключевых дефицитов класса.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">скорректирована рабочая программа при массовых пробелах.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">подготовлены тематические наборы заданий из открытого банка ФИПИ.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">на уроках используется вопрос «На каком основании?», «Где это в тексте?».</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">ученики знают содержание произведений кодификатора.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">отрабатывается распознавание терминов в тексте, а не только их заучивание.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">ученики умеют отличать роды, жанры и направления.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">отработан специальный алгоритм анализа лирики (без поиска сюжета).</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">при анализе текста используется алгоритм: тезис → аргумент → пример → вывод.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">отрабатывается сопоставление произведений по разным основаниям.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">ученики умеют выделять ключевые слова темы сочинения и формулировать главную мысль.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">проводится работа над речевыми ошибками по типологии.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">используется дифференциация помощи (максимум/частичная/самостоятельно).</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">используются «подводящие» упражнения и задания ОГЭ для слабоуспевающих.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">тестовые задания сопровождаются комментарием с привлечением текста.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">ученики проверяют соответствие ответа вопросу.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">развёрнутый ответ оформляется по схеме: тезис → аргумент → пример → вывод.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">используется формирующее оценивание с быстрой обратной связью.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">подготовка к экзамену не подменяет обучение литературе как предмету.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">учитель регулярно фиксирует мини-успехи ученика, а не только ошибки.</li>
+      </ul>
+    </section>
+
+    <section id="about">
+      <h2>13. о проекте</h2>
+      <div class="two-col">
+        <article class="card">
+          <h3>статус проекта</h3>
+          <p>
+            Независимый бесплатный социальный офлайн-ресурс для учителей литературы,
+            методистов, классных руководителей, тьюторов и педагогических наставников.
+          </p>
+          <p>
+            Проект не является официальным ресурсом органа образования и не заменяет
+            профессиональную переподготовку или повышение квалификации.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>методика</h3>
+          <p>
+            Материал построен на идее адресной работы с учебными рисками: сначала диагностика,
+            затем корректировка программы, затем системный урок и формирующее оценивание.
+          </p>
+          <p>
+            Особое внимание уделяется знанию текстов, литературоведческим терминам,
+            анализу, сопоставлению, аргументации и речевой культуре.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>актуальность</h3>
+          <p>
+            Основой служат методические рекомендации по анализу типичных ошибок участников ЕГЭ
+            по литературе. Формат экзаменационных заданий может изменяться, поэтому
+            перед практическим использованием нужно сверять нумерацию заданий и критерии
+            с действующей спецификацией.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>офлайн-формат</h3>
+          <p>
+            Страница работает без интернета, не собирает персональные данные, не содержит рекламы
+            и может быть сохранена на компьютер, флеш-накопитель или распечатана в PDF.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="support">
+      <h2>14. поддержать проект</h2>
+      <div class="support-card">
+        <p>
+          Приложение бесплатное, без рекламы и без сбора персональных данных.
+        </p>
+
+        <p>
+          Проект входит в экосистему независимых офлайн-инструментов ANTI-AI SHIELD.
+          Поддержка добровольная и не влияет на доступ к материалам.
+        </p>
+
+        <div class="inline-control">
+          <span><strong>телефон для перевода:</strong></span>
+          <a class="phone" href="tel:+79202275676">+7 920 227-56-76</a>
+          <button class="btn small" type="button" data-action="copy-phone">копировать номер</button>
+        </div>
+
+        <p>
+          Если вы не можете поддержать деньгами, вы всё равно помогаете проекту:
+          сообщайте об ошибках, предлагайте улучшения и переводите материалы.
+        </p>
+
+        <p>
+          <strong>экосистема проектов:</strong>
+          <a href="https://ancf-hue.github.io/" target="_blank" rel="noopener noreferrer">ANTI-AI SHIELD</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      анти ии qwen академия • бесплатный html-проект • методические рекомендации по литературе • 2027
+    </div>
+  </footer>
+
+  <div id="toastRegion" aria-live="polite" aria-atomic="false"></div>
+
+  <script>
+    "use strict";
+
+    const PHONE_TEXT = "+7 920 227-56-76";
+
+    function showToast(message, type = "success") {
+      const region = document.getElementById("toastRegion");
+      if (!region) return;
+
+      const toast = document.createElement("div");
+      toast.className = "toast" + (type === "error" ? " error" : "");
+      toast.textContent = message;
+      region.appendChild(toast);
+
+      setTimeout(() => {
+        toast.remove();
+      }, 3200);
+    }
+
+    function fallbackCopy(text) {
+      const textarea = document.createElement("textarea");
+      textarea.value = text;
+      textarea.style.position = "fixed";
+      textarea.style.opacity = "0";
+      document.body.appendChild(textarea);
+      textarea.focus();
+      textarea.select();
+
+      try {
+        const ok = document.execCommand("copy");
+        if (ok) {
+          showToast("номер скопирован в буфер обмена.");
+        } else {
+          showToast("не удалось скопировать. номер: " + text, "error");
+        }
+      } catch (error) {
+        showToast("не удалось скопировать. номер: " + text, "error");
+      }
+
+      textarea.remove();
+    }
+
+    async function copyPhone() {
+      const textToCopy = PHONE_TEXT;
+
+      if (navigator.clipboard && window.isSecureContext) {
+        try {
+          await navigator.clipboard.writeText(textToCopy);
+          showToast("номер скопирован в буфер обмена.");
+          return;
+        } catch (error) {
+          fallbackCopy(textToCopy);
+          return;
+        }
+      }
+
+      fallbackCopy(textToCopy);
+    }
+
+    function toggleChecklistItem(item) {
+      const isDone = item.classList.toggle("done");
+      item.setAttribute("aria-checked", isDone ? "true" : "false");
+    }
+
+    document.addEventListener("click", (event) => {
+      const copyButton = event.target.closest("[data-action='copy-phone']");
+      if (copyButton) {
+        event.preventDefault();
+        copyPhone();
+        return;
+      }
+
+      const checklistItem = event.target.closest(".checklist li[role='checkbox']");
+      if (checklistItem) {
+        toggleChecklistItem(checklistItem);
+      }
+    });
+
+    document.addEventListener("keydown", (event) => {
+      const checklistItem = event.target.closest(".checklist li[role='checkbox']");
+      if (!checklistItem) return;
+
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        toggleChecklistItem(checklistItem);
+      }
+    });
+  </script>
+</body>
+</html>
